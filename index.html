@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N1CeR | Веб-разработчик</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Левая панель (десктоп) -->
+    <header class="sidebar">
+        <div class="sidebar-content">
+            <!-- Логотип (N1) -->
+            <div class="logo">
+                <a href="#home">N1CeR</a>
+            </div>
+
+            <!-- Десктоп навигация -->
+            <nav class="main-nav desktop-nav">
+                <ul>
+                    <li><a href="#home" class="nav-link" data-i18n="nav.home">Главная</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav.about">Обо мне</a></li>
+                    <li><a href="#portfolio" class="nav-link" data-i18n="nav.portfolio">Портфолио</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <!-- Соцсети и контакты -->
+            <div class="sidebar-footer">
+                <div class="social-links">
+                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-vk"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-tiktok"></i></a>
+                </div>
+                <div class="contact-email">
+                    <a href="mailto:n1cer@dev.ru">n1cer@dev.ru</a>
+                </div>
+                <!-- Кнопки управления -->
+                <div class="controls">
+                    <button id="theme-toggle" class="control-btn" aria-label="Переключить тему">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button id="lang-toggle" class="control-btn" aria-label="Переключить язык">
+                        EN
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Мобильный хедер (логотип + бургер) -->
+        <div class="mobile-header">
+            <div class="logo">
+                <a href="#home">N1</a>
+            </div>
+            <button class="burger-menu" id="burgerBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню (выезжающее) -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-content">
+            <ul>
+                <li><a href="#home" class="mobile-link" data-i18n="nav.home">Главная</a></li>
+                <li><a href="#about" class="mobile-link" data-i18n="nav.about">Обо мне</a></li>
+                <li><a href="#portfolio" class="mobile-link" data-i18n="nav.portfolio">Портфолио</a></li>
+                <li><a href="#contact" class="mobile-link" data-i18n="nav.contact">Контакты</a></li>
+            </ul>
+            <div class="mobile-social">
+                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-vk"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <div class="mobile-email">
+                <a href="mailto:n1cer@dev.ru">n1cer@dev.ru</a>
+            </div>
+        </div>
+    </div>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Основной контент -->
+    <main class="main-content">
+
+        <!-- Секция Home (Главная) -->
+        <section id="home" class="section home-section">
+            <div class="home-content">
+                <span class="home-greeting" data-i18n="home.greeting">Привет, меня зовут</span>
+                <h1 class="glitch-text" data-text="N1CeR">N1CeR</h1>
+                <p class="home-profession" data-i18n="home.profession">Веб-разработчик & Дизайнер</p>
+                <p class="subtitle" data-i18n="home.subtitle">Создаю современные и функциональные сайты с чистым кодом и красивым дизайном. Превращаю сложные задачи в простые решения.</p>
+                
+                <div class="home-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">2+</span>
+                        <span class="stat-label" data-i18n="home.stat1">года опыта</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label" data-i18n="home.stat2">проектов</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">3+</span>
+                        <span class="stat-label" data-i18n="home.stat3">клиентов</span>
+                    </div>
+                </div>
+
+                <div class="home-buttons">
+                    <a href="#portfolio" class="btn" data-i18n="home.btn">Смотреть работы</a>
+                    <a href="#contact" class="btn btn-outline" data-i18n="home.btn2">Связаться</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция Обо мне + Навыки -->
+        <section id="about" class="section about-section">
+            <h2 class="section-title" data-i18n="about.title">Обо мне</h2>
+            
+            <div class="about-grid">
+                <div class="about-text-content">
+                    <p class="about-text" data-i18n="about.text1">
+                        Привет! Я Артем, но в сети больше известен как N1CeR. Занимаюсь веб-разработкой и дизайном более 3-х лет. Начинал с простых сайтов на HTML и CSS, а сейчас работаю с современными технологиями и фреймворками.
+                    </p>
+                    <p class="about-text" data-i18n="about.text2">
+                        Мой подход — это сочетание чистого, поддерживаемого кода и продуманного интерфейса. Я стараюсь не просто сделать "красиво", а создавать удобные и понятные пользователю продукты. Постоянно учусь новому и слежу за трендами в веб-разработке.
+                    </p>
+                    <p class="about-text" data-i18n="about.text3">
+                        Кроме программирования, увлекаюся дизайном в Figma, люблю экспериментировать с анимациями и интерфейсами.
+                    </p>
+                </div>
+                
+                <div class="about-skills">
+                    <h3 data-i18n="about.skillsTitle">Мой стек технологий</h3>
+                    <div class="skills-grid">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Laravel</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">UI/UX</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">PHP</span>
+                    </div>
+                </div>
+            </div>
+            
+            <button id="details-btn" class="btn btn-outline about-details-btn"><span data-i18n="about.btn">Подробнее обо мне</span> <i class="fas fa-arrow-right"></i></button>
+        </section>
+
+        <!-- Секция Портфолио -->
+        <section id="portfolio" class="section portfolio-section">
+            <h2 class="section-title" data-i18n="portfolio.title">Мои работы</h2>
+
+            <!-- Фильтр -->
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all" data-i18n="filter.all">Все</button>
+                <button class="filter-btn" data-filter="sites" data-i18n="filter.sites">Сайты</button>
+                <button class="filter-btn" data-filter="design" data-i18n="filter.design">Дизайн</button>
+            </div>
+
+            <!-- Сетка проектов (вместо горизонтального скролла) -->
+            <div class="projects-grid">
+                <!-- Проект 1: А-Плюс (типография) -->
+                <div class="project-card" data-category="sites" data-project="1">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/250?random=101" alt="А-Плюс">
+                    </div>
+                    <div class="card-info">
+                        <h3 data-i18n="project1.title">А-Плюс</h3>
+                        <p class="project-tech-badge">Laravel, Tailwind, MySQL</p>
+                        <p class="project-short-desc" data-i18n="project1.short">Сайт для типографии с каталогом и калькулятором</p>
+                    </div>
+                </div>
+
+                <!-- Проект 2: Трафимов (портфолио) -->
+                <div class="project-card" data-category="sites" data-project="2">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/250?random=102" alt="Трафимов">
+                    </div>
+                    <div class="card-info">
+                        <h3 data-i18n="project2.title">Трафимов</h3>
+                        <p class="project-tech-badge">Laravel, HTML, CSS, JS</p>
+                        <p class="project-short-desc" data-i18n="project2.short">Сайт-портфолио для фотографа</p>
+                    </div>
+                </div>
+
+                <!-- Проект 3: Интерьер (одностраничник) -->
+                <div class="project-card" data-category="sites" data-project="3">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/250?random=103" alt="Интерьер">
+                    </div>
+                    <div class="card-info">
+                        <h3 data-i18n="project3.title">Интерьер</h3>
+                        <p class="project-tech-badge">HTML, CSS, JS</p>
+                        <p class="project-short-desc" data-i18n="project3.short">Одностраничный сайт студии дизайна</p>
+                    </div>
+                </div>
+
+                <!-- Проект 4: Кругосвета74 (турагентство) -->
+                <div class="project-card" data-category="sites" data-project="4">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/250?random=104" alt="Кругосвета74">
+                    </div>
+                    <div class="card-info">
+                        <h3 data-i18n="project4.title">Кругосвета74</h3>
+                        <p class="project-tech-badge">HTML, CSS, JS</p>
+                        <p class="project-short-desc" data-i18n="project4.short">Сайт для туристического агентства</p>
+                    </div>
+                </div>
+
+                <!-- Проект 5: Food App (дизайн) -->
+                <div class="project-card" data-category="design" data-project="5">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/250?random=105" alt="Food App">
+                    </div>
+                    <div class="card-info">
+                        <h3 data-i18n="project5.title">Food App</h3>
+                        <p class="project-tech-badge">Figma</p>
+                        <p class="project-short-desc" data-i18n="project5.short">Дизайн мобильного приложения для доставки еды</p>
+                    </div>
+                </div>
+
+                <!-- Проект 6: CRM Dashboard (дизайн) -->
+                <div class="project-card" data-category="design" data-project="6">
+                    <div class="project-img">
+                        <img src="https://picsum.photos/400/250?random=106" alt="CRM Dashboard">
+                    </div>
+                    <div class="card-info">
+                        <h3 data-i18n="project6.title">CRM Dashboard</h3>
+                        <p class="project-tech-badge">Figma</p>
+                        <p class="project-short-desc" data-i18n="project6.short">Дизайн интерфейса для CRM системы</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция Контакты -->
+        <section id="contact" class="section contact-section">
+            <h2 class="section-title" data-i18n="contact.title">Контакты</h2>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p class="contact-text" data-i18n="contact.text">Открыт для предложений и сотрудничества. Если у вас есть интересный проект или идея — пишите, обсудим!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:n1cer@dev.ru">n1cer@dev.ru</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-telegram"></i>
+                            <a href="#" target="_blank">@n1cer_dev</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <a href="#" target="_blank">github.com/n1cer</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-social">
+                    <h3 data-i18n="contact.socialTitle">Социальные сети</h3>
+                    <div class="social-buttons">
+                        <a href="#" class="social-btn github" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-btn telegram" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#" class="social-btn vk" target="_blank"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-btn tiktok" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="mailto:n1cer@dev.ru" class="btn contact-btn" data-i18n="contact.btn">Написать мне</a>
+        </section>
+
+        <!-- Модальное окно "Подробнее обо мне" -->
+        <div id="details-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <h2>N1CeR (Артем)</h2>
+                <p class="lead" data-i18n="modal.lead">Веб-разработчик и дизайнер из России.</p>
+                <p data-i18n="modal.description">Занимаюсь созданием сайтов и веб-интерфейсов более 3-х лет. Начинал с фриланса, работал в веб-студии, сейчас развиваю собственные проекты. Мой подход — это сочетание чистого кода, современного дизайна и внимания к деталям. Постоянно учусь и слежу за трендами.</p>
+                <h3 data-i18n="modal.skillsTitle">Ключевые навыки:</h3>
+                <ul class="modal-skills">
+                    <li data-i18n="modal.skill1"><strong>Frontend:</strong> HTML, CSS (Tailwind), JavaScript (React.js)</li>
+                    <li data-i18n="modal.skill2"><strong>Backend:</strong> Laravel, Node.js (базово), PHP, MySQL</li>
+                    <li data-i18n="modal.skill3"><strong>Дизайн:</strong> Figma, создание прототипов, UI/UX</li>
+                    <li data-i18n="modal.skill4"><strong>Инструменты:</strong> Git, Webpack, Photoshop, VS Code</li>
+                </ul>
+                <p data-i18n="modal.hobby">В свободное время играю на гитаре и изучаю новые технологии.</p>
+            </div>
+        </div>
+
+        <!-- Модальное окно проекта -->
+        <div id="project-modal" class="modal">
+            <div class="modal-content project-modal-content">
+                <span class="close-modal close-project">&times;</span>
+                <div class="project-modal-grid">
+                    <div class="project-gallery">
+                        <div class="main-image">
+                            <img id="modal-main-image" src="" alt="Project screenshot">
+                        </div>
+                        <div class="thumbnail-list" id="modal-thumbnails">
+                            <!-- Миниатюры будут добавляться через JS -->
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h2 id="modal-project-title">Название проекта</h2>
+                        <p id="modal-project-category" class="project-category">Категория</p>
+                        <p id="modal-project-description" data-i18n="project.defaultDesc">Описание проекта будет здесь. Это пример текста, который можно заменить на реальное описание.</p>
+                        <h3 data-i18n="modal.techTitle">Технологии:</h3>
+                        <div class="project-tech" id="modal-project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                        <a href="#" class="btn" target="_blank" data-i18n="modal.liveDemo">Посмотреть</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
